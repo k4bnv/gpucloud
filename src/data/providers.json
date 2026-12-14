@@ -405,8 +405,8 @@
     "logo_emoji": "🔷",
     "affiliate_url": "https://vast.ai/?ref=AFFILIATE_ID",
     "gpu_id": "nvidia-a100",
-    "price_on_demand": 0.4,
-    "price_spot": 0.33,
+    "price_on_demand": 0.87,
+    "price_spot": 0.14,
     "storage_cost_per_gb": 0.08,
     "egress_cost_per_gb": 0,
     "rating": 4.5,
@@ -419,7 +419,7 @@
     "payment_model": "Marketplace",
     "cloud_type": "Community",
     "has_api_cli": true,
-    "last_updated": "2026-11-20T23:53:02.255Z",
+    "last_updated": "2026-12-14T07:35:03.262Z",
     "available_count": 1
   },
   {
@@ -430,7 +430,7 @@
     "affiliate_url": "https://vast.ai/?ref=AFFILIATE_ID",
     "gpu_id": "nvidia-rtx-4090",
     "price_on_demand": 0.47,
-    "price_spot": 0.47,
+    "price_spot": 0.27,
     "storage_cost_per_gb": 0.08,
     "egress_cost_per_gb": 0,
     "rating": 4.5,
@@ -443,7 +443,7 @@
     "payment_model": "Marketplace",
     "cloud_type": "Community",
     "has_api_cli": true,
-    "last_updated": "2026-12-12T05:38:09.287Z",
+    "last_updated": "2026-12-14T07:35:03.262Z",
     "available_count": 1
   },
   {
@@ -603,7 +603,7 @@
     "payment_model": "Marketplace",
     "cloud_type": "Community",
     "has_api_cli": true,
-    "last_updated": "2026-12-13T12:53:17.784Z",
+    "last_updated": "2026-12-14T07:35:03.262Z",
     "available_count": 1
   },
   {
