@@ -589,8 +589,8 @@
     "logo_emoji": "🔷",
     "affiliate_url": "https://vast.ai/?ref=AFFILIATE_ID",
     "gpu_id": "nvidia-rtx-5090",
-    "price_on_demand": 0.2,
-    "price_spot": 0.16,
+    "price_on_demand": 0.5,
+    "price_spot": 0.67,
     "storage_cost_per_gb": 0.08,
     "egress_cost_per_gb": 0,
     "rating": 4.5,
@@ -603,7 +603,7 @@
     "payment_model": "Marketplace",
     "cloud_type": "Community",
     "has_api_cli": true,
-    "last_updated": "2026-12-16T16:57:20.343Z",
+    "last_updated": "2026-12-17T05:25:56.082Z",
     "available_count": 1
   },
   {
